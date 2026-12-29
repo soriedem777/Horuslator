@@ -152,8 +152,8 @@ android {
     productFlavors {
         standard {
             dimension "version"
-            applicationId "com.winlator.banner"
-            resValue "string", "app_name", "Bannerlator Bionic"
+            applicationId "com.horuslator"
+            resValue "string", "app_name", "Horuslator"
         }
         ludashi {
             dimension "version"
